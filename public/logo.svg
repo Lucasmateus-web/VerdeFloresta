@@ -1,0 +1,26 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .text-primary { fill: #406D61; }
+      .text-secondary { fill: #E0F2E9; }
+      .leaf { fill: #406D61; }
+    }
+  </style>
+  
+  <!-- Ícone de Folha/Árvore Estilizada -->
+  <g transform="translate(0, 5)">
+    <!-- Folha principal -->
+    <path class="leaf" d="M20 45C20 45 8 35 8 22C8 12 15 5 20 2C25 5 32 12 32 22C32 35 20 45 20 45Z" fill="#406D61"/>
+    <!-- Detalhe da folha -->
+    <path d="M20 8V38" stroke="#224B40" stroke-width="2" stroke-linecap="round"/>
+    <path d="M20 15L14 20" stroke="#224B40" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M20 22L26 27" stroke="#224B40" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M20 28L14 33" stroke="#224B40" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- Círculo de fundo -->
+    <circle cx="20" cy="24" r="22" stroke="#224B40" stroke-width="2" fill="none" opacity="0.3"/>
+  </g>
+  
+  <!-- Texto VerdeFloresta -->
+  <text x="50" y="28" class="text-primary" font-family="Geist, system-ui, sans-serif" font-size="18" font-weight="700" fill="#133129">Verde</text>
+  <text x="50" y="48" class="text-secondary" font-family="Geist, system-ui, sans-serif" font-size="18" font-weight="700" fill="#406D61">Floresta</text>
+</svg>
